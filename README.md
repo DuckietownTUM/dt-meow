@@ -38,5 +38,5 @@ dts devel build -H <bot-name>
 Run the system on the Duckiebot:
 
 ```bash
-dts devel run -H <bot-name>
+dts devel run -L lane-following -H <bot-name>
 ```
